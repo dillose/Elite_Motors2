@@ -1,0 +1,941 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Элит Моторс — автосервис в Санкт-Петербурге. Ремонт и обслуживание российских, европейских и китайских автомобилей.">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>Элит Моторс — автосервис в Санкт-Петербурге</title>
+    <link rel="icon" href="assets/images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,800;1,800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <div class="container header-container">
+
+        <a href="#home" class="logo" aria-label="Элит Моторс — на главную">
+            <img src="assets/images/logo.png" alt="Элит Моторс">
+        </a>
+
+        <nav class="navigation" id="navigation">
+            <a href="#directions">Направления</a>
+            <a href="#services">Услуги</a>
+            <a href="#gallery">Фотогалерея</a>
+            <a href="#about">О компании</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="social-link" href="https://yandex.ru/maps/-/CXGeI8PU"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Элит Моторс на Яндекс Картах"
+               title="Мы на Яндекс Картах">
+                <span class="social-map-mark">Я</span>
+            </a>
+
+            <a class="social-link" href="https://vk.ru/club40059563"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Сообщество Элит Моторс ВКонтакте"
+            title="Элит Моторс ВКонтакте">
+            <span class="vk-mark">VK</span>
+            </a>
+
+            <button type="button" class="header-button" data-booking>Записаться</button>
+        </div>
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="navigation"
+            type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+
+                <p class="hero-label">АВТОСЕРВИС • САНКТ-ПЕТЕРБУРГ</p>
+
+                <h1>ЭЛИТ МОТОРС</h1>
+
+                <h2>
+                    Профессиональный ремонт
+                    и обслуживание автомобилей
+                </h2>
+
+                <p class="hero-description">
+                    14 лет опыта. Комплексное обслуживание
+                    российских, европейских и китайских автомобилей.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#directions" class="primary-button">
+                        Наши направления
+                    </a>
+
+                    <a href="#contacts" class="secondary-button">
+                        Как нас найти
+                    </a>
+                </div>
+
+                <div class="hero-bottom-line">
+                    <span></span>
+                    <p>Один автосервис — два направления обслуживания</p>
+                </div>
+
+            </div>
+
+            <aside class="hero-panel" aria-label="Позвонить в автосервис">
+                <p class="hero-panel-title">Позвоните — подскажем и запишем</p>
+                <a href="tel:+79319794509" class="hero-call"><small>Российские и европейские</small><strong>+7 931 979-45-09</strong></a>
+                <a href="tel:+79310044509" class="hero-call"><small>Китайские</small><strong>+7 931 004-45-09</strong></a>
+                <p class="hero-panel-hours">Ежедневно с 9:00 до 21:00</p>
+            </aside>
+        </div>
+    </section>
+
+    <!-- НАПРАВЛЕНИЯ -->
+    <section class="directions" id="directions">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-label">НАШИ НАПРАВЛЕНИЯ</p>
+                <h2>Выберите направление</h2>
+                <p>
+                    Мультимарочное обслуживание российских,
+                    европейских и китайских автомобилей.
+                </p>
+            </div>
+
+            <div class="direction-cards">
+
+                <article class="direction-card">
+                    <div class="direction-image europe-image">
+                        <span class="image-placeholder-label">
+                            ФОТО: автомобиль в рабочей зоне сервиса
+                        </span>
+                        <span class="direction-tag">01 / НАПРАВЛЕНИЕ</span>
+                    </div>
+
+                    <div class="direction-info">
+                        <p class="direction-overline">МУЛЬТИМАРОЧНЫЙ СЕРВИС</p>
+                        <h3>Российские и европейские автомобили</h3>
+                        <p>
+                            Техническое обслуживание и ремонт автомобилей
+                            российских и европейских производителей.
+                        </p>
+
+                        <a href="tel:+79319794509" class="phone-link">
+                            +7 931 979-45-09
+                        </a>
+
+                        <a href="tel:+79319794509" class="card-button">
+                            Позвонить
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="direction-card">
+                    <div class="direction-image china-image">
+                        <span class="image-placeholder-label">
+                            ФОТО: китайский автомобиль в автосервисе
+                        </span>
+                        <span class="direction-tag">02 / НАПРАВЛЕНИЕ</span>
+                    </div>
+
+                    <div class="direction-info">
+                        <p class="direction-overline">МУЛЬТИМАРОЧНЫЙ СЕРВИС</p>
+                        <h3>Китайские автомобили</h3>
+                        <p>
+                            Техническое обслуживание и ремонт автомобилей
+                            китайских производителей.
+                        </p>
+
+                        <a href="tel:+79310044509" class="phone-link">
+                            +7 931 004-45-09
+                        </a>
+
+                        <a href="tel:+79310044509" class="card-button">
+                            Позвонить
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="advantages">
+        <div class="container">
+
+            <div class="advantages-heading">
+                <div>
+                    <p class="section-label">ЭЛИТ МОТОРС</p>
+                    <h2>Комплексный подход<br>к обслуживанию автомобиля</h2>
+                </div>
+                <p>
+                    Основные направления работы автосервиса
+                    собраны в одном месте.
+                </p>
+            </div>
+
+            <div class="advantages-grid">
+
+                <article class="advantage-item">
+                    <span class="advantage-number">01</span>
+                    <div class="advantage-icon" data-count="14">14</div>
+                    <h3>14 лет опыта</h3>
+                    <p>Опыт работы в сфере обслуживания автомобилей.</p>
+                </article>
+
+                <article class="advantage-item">
+                    <span class="advantage-number">02</span>
+                    <div class="advantage-icon" data-count="2" data-pad="2">02</div>
+                    <h3>Два направления</h3>
+                    <p>Отдельные направления для разных групп автомобилей.</p>
+                </article>
+
+                <article class="advantage-item">
+                    <span class="advantage-number">03</span>
+                    <div class="advantage-icon" data-count="8" data-pad="2">08</div>
+                    <h3>Основные системы автомобиля</h3>
+                    <p>Восемь категорий услуг в каталоге автосервиса.</p>
+                </article>
+
+                <article class="advantage-item">
+                    <span class="advantage-number">04</span>
+                    <div class="advantage-icon">∞</div>
+                    <h3>Разные марки автомобилей</h3>
+                    <p>Мультимарочный формат обслуживания.</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ФОТОГАЛЕРЕЯ -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-label">ЗНАКОМСТВО С АВТОСЕРВИСОМ</p>
+                <h2>Элит Моторс в фотографиях</h2>
+                <p>
+                    Пространство автосервиса, рабочие процессы
+                    и люди, которые занимаются автомобилями.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item gallery-item-large">
+                    <div class="photo-placeholder photo-facade">
+                        <span class="photo-number">01</span>
+                        <span class="photo-placeholder-title">Фасад автосервиса</span>
+                        <span class="photo-placeholder-description">
+                            Нужна фотография здания целиком:
+                            вывеска, вход и въезд на территорию.
+                        </span>
+                    </div>
+                    <p class="gallery-caption">Автосервис «Элит Моторс»</p>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="photo-placeholder photo-workshop">
+                        <span class="photo-number">02</span>
+                        <span class="photo-placeholder-title">Рабочая зона</span>
+                        <span class="photo-placeholder-description">
+                            Нужен общий снимок помещения,
+                            подъёмников и оборудования.
+                        </span>
+                    </div>
+                    <p class="gallery-caption">Рабочее пространство</p>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="photo-placeholder photo-mechanic">
+                        <span class="photo-number">03</span>
+                        <span class="photo-placeholder-title">Мастера за работой</span>
+                        <span class="photo-placeholder-description">
+                            Нужна фотография специалиста
+                            во время ремонта автомобиля.
+                        </span>
+                    </div>
+                    <p class="gallery-caption">Рабочий процесс</p>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="photo-placeholder photo-car">
+                        <span class="photo-number">04</span>
+                        <span class="photo-placeholder-title">Автомобиль на подъёмнике</span>
+                        <span class="photo-placeholder-description">
+                            Нужен снимок автомобиля
+                            во время технического обслуживания.
+                        </span>
+                    </div>
+                    <p class="gallery-caption">Обслуживание автомобилей</p>
+                </div>
+
+                <div class="gallery-item">
+                    <div class="photo-placeholder photo-equipment">
+                        <span class="photo-number">05</span>
+                        <span class="photo-placeholder-title">Оборудование</span>
+                        <span class="photo-placeholder-description">
+                            Нужен качественный снимок
+                            используемого оборудования и инструментов.
+                        </span>
+                    </div>
+                    <p class="gallery-caption">Оборудование и инструменты</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="services" id="services">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-label">ЧТО МЫ ДЕЛАЕМ</p>
+                <h2>Наши услуги</h2>
+                <p>
+                    Основные направления ремонта и технического
+                    обслуживания автомобилей.
+                </p>
+            </div>
+
+            <div class="service-search">
+    <label class="service-search-label" for="service-search">Найти услугу</label>
+    <div class="service-search-field">
+        <input type="search" id="service-search" placeholder="Например: замена масла, АКПП, форсунки"
+               autocomplete="off" aria-controls="service-list">
+        <button type="button" id="service-search-clear" aria-label="Очистить поиск" hidden>×</button>
+    </div>
+    <p class="service-search-status" id="service-search-status" aria-live="polite"></p>
+    <p class="service-empty" id="service-empty" hidden>
+        Такой услуги в списке не нашлось. Позвоните нам — подскажем:
+        <a href="tel:+79319794509">+7 931 979-45-09</a> (российские и европейские) или
+        <a href="tel:+79310044509">+7 931 004-45-09</a> (китайские).
+    </p>
+</div>
+
+
+
+
+<div id="service-list" class="service-cards service-accordion">
+
+                <details class="service-card" name="service-category">
+                    <summary>
+                        <span class="service-card-number">01</span>
+                        <span class="service-card-title">Техническое обслуживание и диагностика</span>
+                        <span class="service-card-arrow"></span>
+                    </summary>
+                    <ul>
+                        <li>Полное сервисное обслуживание</li>
+                        <li>Замена масла</li>
+                        <li>Компьютерная диагностика автомобиля</li>
+                        <li>Предрейсовый техосмотр</li>
+                        <li>Шиномонтаж</li>
+                        <li>Развал-схождение</li>
+                    </ul>
+                </details>
+
+                <details class="service-card" name="service-category">
+                    <summary>
+                        <span class="service-card-number">02</span>
+                        <span class="service-card-title">Ремонт двигателя</span>
+                        <span class="service-card-arrow"></span>
+                    </summary>
+                    <ul>
+                        <li>Ремонт двигателя</li>
+                        <li>Ремонт ГБЦ</li>
+                        <li>Замена ГРМ</li>
+                        <li>Раскоксовка двигателя</li>
+                        <li>Ремонт турбокомпрессора</li>
+                    </ul>
+                </details>
+
+                <details class="service-card" name="service-category">
+                    <summary>
+                        <span class="service-card-number">03</span>
+                        <span class="service-card-title">Ремонт трансмиссии</span>
+                        <span class="service-card-arrow"></span>
+                    </summary>
+                    <ul>
+                        <li>Ремонт АКПП</li>
+                        <li>Ремонт деталей АКПП</li>
+                        <li>Ремонт РКПП</li>
+                        <li>Ремонт КПП</li>
+                        <li>Ремонт сцепления</li>
+                    </ul>
+                </details>
+
+                <details class="service-card" name="service-category">
+                    <summary>
+                        <span class="service-card-number">04</span>
+                        <span class="service-card-title">Ходовая часть и рулевое управление</span>
+                        <span class="service-card-arrow"></span>
+                    </summary>
+                    <ul>
+                        <li>Ремонт ходовой части</li>
+                        <li>Ремонт шаровых опор</li>
+                        <li>Ремонт рулевых реек</li>
+                        <li>Ремонт гидроусилителя руля</li>
+                        <li>Ремонт рулевого редуктора</li>
+                        <li>Ремонт карданных валов</li>
+                    </ul>
+                </details>
+
+                <details class="service-card" name="service-category">
+                    <summary>
+                        <span class="service-card-number">05</span>
+                        <span class="service-card-title">Тормозная система</span>
+                        <span class="service-card-arrow"></span>
+                    </summary>
+                    <ul>
+                        <li>Ремонт тормозной системы</li>
+                    </ul>
+                </details>
+
+                <details class="service-card" name="service-category">
+                    <summary>
+                        <span class="service-card-number">06</span>
+                        <span class="service-card-title">Топливная система</span>
+                        <span class="service-card-arrow"></span>
+                    </summary>
+                    <ul>
+                        <li>Ремонт топливной системы</li>
+                        <li>Промывка инжектора</li>
+                        <li>Ремонт форсунок</li>
+                        <li>Чистка форсунок</li>
+                    </ul>
+                </details>
+
+                <details class="service-card" name="service-category">
+                    <summary>
+                        <span class="service-card-number">07</span>
+                        <span class="service-card-title">Электрика и электроника</span>
+                        <span class="service-card-arrow"></span>
+                    </summary>
+                    <ul>
+                        <li>Ремонт автоэлектрики</li>
+                        <li>Ремонт автоэлектроники</li>
+                        <li>Ремонт генераторов</li>
+                        <li>Ремонт стартеров</li>
+                    </ul>
+                </details>
+
+                <details class="service-card" name="service-category">
+                    <summary>
+                        <span class="service-card-number">08</span>
+                        <span class="service-card-title">Дополнительные работы и оборудование</span>
+                        <span class="service-card-arrow"></span>
+                    </summary>
+                    <ul>
+                        <li>Установка дополнительного оборудования</li>
+                        <li>Установка парктроника</li>
+                        <li>Установка сигнализации</li>
+                        <li>Заправка и ремонт автокондиционера</li>
+                        <li>Ремонт системы охлаждения</li>
+                        <li>Ремонт выхлопной системы</li>
+                        <li>Ремонт катализаторов</li>
+                        <li>Удаление катализаторов</li>
+                        <li>Запчасти и комплектующие под заказ</li>
+                    </ul>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="process" id="process">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label">КАК МЫ РАБОТАЕМ</p>
+            <h2>Как проходит обслуживание</h2>
+            <p>Четыре понятных шага от звонка до выдачи автомобиля.</p>
+        </div>
+        <ol class="process-steps">
+            <li class="process-step">
+                <span class="process-number">01</span>
+                <h3>Обращение</h3>
+                <p>Вы звоните по нужному направлению и описываете задачу.</p>
+            </li>
+            <li class="process-step">
+                <span class="process-number">02</span>
+                <h3>Осмотр и диагностика</h3>
+                <p>Специалист осматривает автомобиль и определяет, что требуется.</p>
+                <!-- ДОБАВИТЬ: как именно проходит диагностика, платная ли она (только после подтверждения владельцем) -->
+            </li>
+            <li class="process-step">
+                <span class="process-number">03</span>
+                <h3>Согласование работ</h3>
+                <p>Обсуждаем перечень работ до начала ремонта.</p>
+                <!-- ДОБАВИТЬ: порядок согласования стоимости и сроков (после подтверждения) -->
+            </li>
+            <li class="process-step">
+                <span class="process-number">04</span>
+                <h3>Ремонт и выдача</h3>
+                <p>Выполняем работы и передаём автомобиль вам.</p>
+                <!-- ДОБАВИТЬ: гарантия — срок и условия, ТОЛЬКО если владелец подтвердит -->
+            </li>
+        </ol>
+    </div>
+</section>
+
+
+
+<section class="works" id="works">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label">ПРИМЕРЫ РАБОТ</p>
+            <h2>Выполненные работы</h2>
+            <p>Реальные случаи из практики автосервиса.</p>
+        </div>
+        <div class="works-grid">
+            <!-- Копируйте карточку для каждого случая -->
+            <article class="work-card">
+                <div class="photo-placeholder photo-car">
+                    <span class="photo-number">W1</span>
+                    <span class="photo-placeholder-title">Фото автомобиля</span>
+                    <span class="photo-placeholder-description">
+                        <!-- ДОБАВИТЬ: фото «до/после» или процесса работы, с согласия владельца авто -->
+                        Здесь будет фотография автомобиля.
+                    </span>
+                </div>
+                <div class="work-body">
+                    <p class="work-car">ДОБАВИТЬ: марка, модель, год</p>
+                    <h3>Проблема</h3>
+                    <p>ДОБАВИТЬ: с чем обратился клиент.</p>
+                    <h3>Что сделали</h3>
+                    <p>ДОБАВИТЬ: перечень выполненных работ.</p>
+                    <p class="work-meta">ДОБАВИТЬ: срок работ / направление (по желанию)</p>
+                </div>
+            </article>
+            <article class="work-card">
+                <div class="photo-placeholder photo-workshop">
+                    <span class="photo-number">W2</span>
+                    <span class="photo-placeholder-title">Фото автомобиля</span>
+                    <span class="photo-placeholder-description">Здесь будет фотография автомобиля.</span>
+                </div>
+                <div class="work-body">
+                    <p class="work-car">ДОБАВИТЬ: марка, модель, год</p>
+                    <h3>Проблема</h3><p>ДОБАВИТЬ: с чем обратился клиент.</p>
+                    <h3>Что сделали</h3><p>ДОБАВИТЬ: перечень выполненных работ.</p>
+                </div>
+            </article>
+            <article class="work-card">
+                <div class="photo-placeholder photo-equipment">
+                    <span class="photo-number">W3</span>
+                    <span class="photo-placeholder-title">Фото автомобиля</span>
+                    <span class="photo-placeholder-description">Здесь будет фотография автомобиля.</span>
+                </div>
+                <div class="work-body">
+                    <p class="work-car">ДОБАВИТЬ: марка, модель, год</p>
+                    <h3>Проблема</h3><p>ДОБАВИТЬ: с чем обратился клиент.</p>
+                    <h3>Что сделали</h3><p>ДОБАВИТЬ: перечень выполненных работ.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="prices" id="prices">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label">СТОИМОСТЬ</p>
+            <h2>Прайс-лист</h2>
+            <p>Ориентировочная стоимость основных работ.</p>
+        </div>
+        <div class="price-table-wrap">
+            <table class="price-table">
+                <thead>
+                    <tr><th>Услуга</th><th>Российские и европейские</th><th>Китайские</th></tr>
+                </thead>
+                <tbody>
+                    <tr class="price-category"><td colspan="3">01 · Техническое обслуживание и диагностика</td></tr>
+                    <tr><td>Замена масла</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+                    <tr><td>Компьютерная диагностика</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+                    <tr><td>Шиномонтаж</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+                    <tr><td>Развал-схождение</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+
+                    <tr class="price-category"><td colspan="3">02 · Ремонт двигателя</td></tr>
+                    <tr><td>Замена ГРМ</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+                    <tr><td>Ремонт ГБЦ</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+
+                    <tr class="price-category"><td colspan="3">03 · Ремонт трансмиссии</td></tr>
+                    <tr><td>Ремонт АКПП</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+                    <tr><td>Ремонт сцепления</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+
+                    <tr class="price-category"><td colspan="3">04 · Ходовая часть и рулевое управление</td></tr>
+                    <tr><td>Ремонт ходовой части</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+
+                    <tr class="price-category"><td colspan="3">05 · Тормозная система</td></tr>
+                    <tr><td>Ремонт тормозной системы</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+
+                    <tr class="price-category"><td colspan="3">06 · Топливная система</td></tr>
+                    <tr><td>Чистка форсунок</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+
+                    <tr class="price-category"><td colspan="3">07 · Электрика и электроника</td></tr>
+                    <tr><td>Ремонт генераторов и стартеров</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+
+                    <tr class="price-category"><td colspan="3">08 · Дополнительные работы и оборудование</td></tr>
+                    <tr><td>Заправка автокондиционера</td><td class="price-empty">ДОБАВИТЬ цену</td><td class="price-empty">ДОБАВИТЬ цену</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="price-note">
+            <!-- ДОБАВИТЬ: формулировка про окончательную стоимость (например, «определяется после диагностики») — согласовать с владельцем -->
+            Окончательная стоимость уточняется по телефону.
+        </p>
+    </div>
+</section>
+
+
+
+<section class="reviews" id="reviews">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label">ОТЗЫВЫ</p>
+            <h2>Что говорят клиенты</h2>
+            <p>Только настоящие отзывы с указанием источника.</p>
+        </div>
+        <div class="reviews-grid">
+            <!-- Копируйте карточку. Источник обязателен: Яндекс Карты / VK / и т.д. -->
+            <blockquote class="review-card">
+                <p class="review-text">ДОБАВИТЬ: текст настоящего отзыва без правок по смыслу.</p>
+                <footer>
+                    <strong>ДОБАВИТЬ: имя автора</strong>
+                    <span>Источник: ДОБАВИТЬ (например, Яндекс Карты) · <a href="#" class="review-source">ссылка на отзыв</a></span>
+                    <!-- ДОБАВИТЬ: ссылку на оригинал в href -->
+                </footer>
+            </blockquote>
+            <blockquote class="review-card">
+                <p class="review-text">ДОБАВИТЬ: текст настоящего отзыва.</p>
+                <footer><strong>ДОБАВИТЬ: имя автора</strong><span>Источник: ДОБАВИТЬ · <a href="#" class="review-source">ссылка на отзыв</a></span></footer>
+            </blockquote>
+            <blockquote class="review-card">
+                <p class="review-text">ДОБАВИТЬ: текст настоящего отзыва.</p>
+                <footer><strong>ДОБАВИТЬ: имя автора</strong><span>Источник: ДОБАВИТЬ · <a href="#" class="review-source">ссылка на отзыв</a></span></footer>
+            </blockquote>
+        </div>
+        <p class="reviews-more">
+            <a href="https://yandex.ru/maps/-/CXGeI8PU" target="_blank" rel="noopener noreferrer">Все отзывы на Яндекс Картах ↗</a>
+        </p>
+    </div>
+</section>
+
+
+
+<section class="faq" id="faq">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label">ВОПРОСЫ И ОТВЕТЫ</p>
+            <h2>Частые вопросы</h2>
+            <p>ДОБАВИТЬ: ответ.</p>
+        </div>
+        <div class="faq-list">
+            <details class="faq-item" name="faq">
+                <summary><span>Нужно ли записываться заранее?</span><span class="faq-arrow"></span></summary>
+                <p>ДОБАВИТЬ: ответ.</p>
+            </details>
+            <details class="faq-item" name="faq">
+                <summary><span>Сколько времени занимает диагностика?</span><span class="faq-arrow"></span></summary>
+                <p>ДОБАВИТЬ: ответ.</p>
+            </details>
+            <details class="faq-item" name="faq">
+                <summary><span>Как определяется стоимость ремонта?</span><span class="faq-arrow"></span></summary>
+                <p>ДОБАВИТЬ: ответ.(согласовать)</p>
+            </details>
+            <details class="faq-item" name="faq">
+                <summary><span>Есть ли гарантия на работы?</span><span class="faq-arrow"></span></summary>
+                <p>ДОБАВИТЬ: ответ.</p>
+            </details>
+            <details class="faq-item" name="faq">
+                <summary><span>Можно ли привезти свои запчасти?</span><span class="faq-arrow"></span></summary>
+                <p>ДОБАВИТЬ: ответ.</p>
+            </details>
+            <details class="faq-item" name="faq">
+                <summary><span>Какой номер выбрать: для российских/европейских или китайских авто?</span><span class="faq-arrow"></span></summary>
+                <p>Для российских и европейских автомобилей — <a href="tel:+79319794509">+7 931 979-45-09</a>,
+                   для китайских — <a href="tel:+79310044509">+7 931 004-45-09</a>.</p>
+            </details>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- О КОМПАНИИ -->
+    <section class="about" id="about">
+        <div class="container">
+
+            <div class="about-layout">
+
+                <div class="about-main">
+                    <p class="section-label">НЕМНОГО О НАС</p>
+                    <h2>Автосервис<br>«Элит Моторс»</h2>
+
+                    <p>
+                        «Элит Моторс» — автосервис в Санкт-Петербурге,
+                        специализирующийся на техническом обслуживании
+                        и ремонте автомобилей различных марок.
+                    </p>
+
+                    <p>
+                        Мы работаем с российскими, европейскими
+                        и китайскими автомобилями. В каталоге представлены
+                        услуги по обслуживанию и ремонту основных систем
+                        автомобиля.
+                    </p>
+
+                    <a href="#contacts" class="about-link">
+                        Найти автосервис <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <div class="about-visual">
+                    <div class="about-photo-placeholder">
+                        <span class="photo-number">06</span>
+                        <strong>ФОТО АВТОСЕРВИСА</strong>
+                        <p>
+                            Здесь будет крупная фотография
+                            рабочего помещения или команды.
+                        </p>
+                    </div>
+
+                    <div class="about-experience">
+                        <span class="about-years">14</span>
+                        <span class="about-years-label">лет опыта</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- КОМАНДА -->
+    <section class="team">
+        <div class="container">
+
+            <div class="team-heading">
+                <div class="section-heading">
+                    <p class="section-label">ЛЮДИ И РАБОТА</p>
+                    <h2>Команда автосервиса</h2>
+                    <p>
+                        Познакомим посетителей сайта с людьми,
+                        которые работают в «Элит Моторс».
+                    </p>
+                </div>
+            </div>
+
+            <div class="team-content">
+                <div class="team-photo-placeholder">
+                    <span class="photo-number">07</span>
+                    <strong>ОБЩАЯ ФОТОГРАФИЯ КОМАНДЫ</strong>
+                    <p>
+                        Нужен общий снимок сотрудников в автосервисе.
+                        Желательно показать людей на фоне рабочей зоны.
+                    </p>
+                </div>
+
+                <div class="team-description">
+                    <span class="team-accent-line"></span>
+                    <h3>За каждым автомобилем стоят люди</h3>
+                    <p>
+                        Здесь разместим фотографии специалистов,
+                        их имена и должности 
+                    </p>
+                    <p class="team-note">
+                        Блок подготовлен для реальных фотографий
+                        и подтверждённых сведений о сотрудниках.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ И КАРТА -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-label">МЫ НА СВЯЗИ</p>
+                <h2>Как нас найти</h2>
+                <p>
+                    Позвоните по нужному направлению
+                    или постройте маршрут до автосервиса.
+                </p>
+            </div>
+
+            <div class="contacts-layout">
+
+                <div class="contacts-info">
+
+                    <div class="contact-address">
+                        <span class="contact-overline">АДРЕС</span>
+                        <h3>Элит Моторс</h3>
+                        <p>Санкт-Петербург,<br>пр. Народного Ополчения, 68Б</p>
+                        <a href="https://yandex.ru/maps/-/CXGeI8PU"
+                           target="_blank" rel="noopener noreferrer"
+                           class="route-link">
+                            Построить маршрут <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-phone">
+                        <span class="contact-overline">РОССИЙСКИЕ И ЕВРОПЕЙСКИЕ АВТОМОБИЛИ</span>
+                        <a href="tel:+79319794509">+7 931 979-45-09</a>
+                    </div>
+
+                    <div class="contact-phone">
+                        <span class="contact-overline">КИТАЙСКИЕ АВТОМОБИЛИ</span>
+                        <a href="tel:+79310044509">+7 931 004-45-09</a>
+                    </div>
+
+                    <div class="contact-map-link">
+                        <span class="map-pin-icon">Я</span>
+                        <div>
+                            <strong>Мы на Яндекс Картах</strong>
+                            <p>Посмотрите расположение автосервиса.</p>
+                        </div>
+                        <a href="https://yandex.ru/maps/-/CXGeI8PU"
+                           target="_blank" rel="noopener noreferrer"
+                           aria-label="Открыть Яндекс Карты">↗</a>
+                    </div>
+
+                </div>
+
+                <div class="map-wrapper">
+                    <iframe
+                        src="https://yandex.ru/map-widget/v1/?ll=30.165027%2C59.824365&z=16&pt=30.165027%2C59.824365"
+                        title="Расположение автосервиса Элит Моторс на Яндекс Картах"
+                        loading="lazy"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ПОДВАЛ -->
+<footer class="footer footer-pro">
+    <div class="container">
+        <div class="footer-hero">
+            <h2 class="footer-title">ЭЛИТ МОТОРС</h2>
+            <p>Автосервис в Санкт-Петербурге · 14 лет опыта</p>
+        </div>
+
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo"><img src="assets/images/logo.png" alt="Элит Моторс"></a>
+                <p>Обслуживание и ремонт российских, европейских и китайских автомобилей.</p>
+                <div class="footer-socials">
+                    <a class="social-link" href="https://yandex.ru/maps/-/CXGeI8PU" target="_blank"
+                       rel="noopener noreferrer" aria-label="Яндекс Карты"><span class="social-map-mark">Я</span></a>
+                    <!-- ДОБАВИТЬ: ссылку на официальное сообщество VK вместо <span>; заменить на <a href="…"> -->
+                    <a class="social-link" href="https://vk.ru/club40059563" target="_blank"
+                        rel="noopener noreferrer" aria-label="Сообщество Элит Моторс ВКонтакте" title="Элит Моторс ВКонтакте"> <span class="vk-mark">VK</span></a>
+                    <!-- ДОБАВИТЬ: другие соцсети, если есть (Telegram, WhatsApp) — только официальные -->
+                </div>
+            </div>
+
+            <div class="footer-navigation">
+                <h3>Навигация</h3>
+                <a href="#directions">Направления</a>
+                <a href="#services">Услуги</a>
+                <a href="#process">Как мы работаем</a>
+                <a href="#prices">Прайс-лист</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#faq">Вопросы</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+
+            <div class="footer-contacts">
+                <h3>Контакты</h3>
+                <p>Санкт-Петербург,<br>пр. Народного Ополчения, 68Б</p>
+                <a href="tel:+79319794509">+7 931 979-45-09 <small>рос. и европ.</small></a>
+                <a href="tel:+79310044509">+7 931 004-45-09 <small>китайские</small></a>
+                <p class="footer-hours">График работы: с 9:00 до 21:00</p>
+                <a href="https://yandex.ru/maps/-/CXGeI8PU" target="_blank" rel="noopener noreferrer">Построить маршрут ↗</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="current-year">2026</span> Элит Моторс</p>
+            <!-- ДОБАВИТЬ: ИНН/ОГРН и реквизиты юрлица, если владелец требует -->
+            <a href="#home">Наверх ↑</a>
+        </div>
+    </div>
+</footer>
+
+<dialog class="booking" id="booking" aria-labelledby="booking-title">
+    <form method="dialog" class="booking-box">
+        <button class="booking-close" aria-label="Закрыть">×</button>
+        <h2 id="booking-title">Запись на сервис</h2>
+        <p class="booking-lead">Выберите тип автомобиля — позвоните по нужному номеру.</p>
+        <div class="booking-tabs" role="group" aria-label="Тип автомобиля">
+            <button type="button" class="is-active" data-phone="+79319794509" data-display="+7 931 979-45-09">Российский или европейский</button>
+            <button type="button" data-phone="+79310044509" data-display="+7 931 004-45-09">Китайский</button>
+        </div>
+        <a class="primary-button booking-call" id="booking-call" href="tel:+79319794509">Позвонить +7 931 979-45-09</a>
+        <p class="booking-hours">Ежедневно с 9:00 до 21:00</p>
+    </form>
+</dialog>
+
+<button type="button" class="to-top" id="to-top" aria-label="Наверх">↑</button>
+
+<div class="call-fab" id="call-fab">
+    <div class="call-fab-panel" id="call-fab-panel" hidden>
+        <a href="tel:+79319794509"><small>Российские и европейские</small>+7 931 979-45-09</a>
+        <a href="tel:+79310044509"><small>Китайские</small>+7 931 004-45-09</a>
+    </div>
+    <button type="button" class="call-fab-button" id="call-fab-button"
+            aria-expanded="false" aria-controls="call-fab-panel">
+        <span aria-hidden="true">☎</span> Позвонить
+    </button>
+</div>
+
+
+
+<script src="js/script.js"></script>
+<script>
+    const yearElement = document.getElementById("current-year");
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+</script>
+
+</body>
+</html>
